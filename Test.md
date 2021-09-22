@@ -1,1 +1,0 @@
-This is a fork to work on adding support for new devices. The main Batocera repo is located at https://github.com/batocera-linux/batocera.linux
